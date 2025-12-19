@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.verificacao{
+    gap: 1%;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+input{
+    height: 50px;
+    width: 350px;
+    font-size: 20px;
+}
+button{
+    height: 50px;
+    width: 100px;
+}
+.resultado{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+h1{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+}
